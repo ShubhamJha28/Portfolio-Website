@@ -163,6 +163,52 @@ export const DATA = {
   ],
   projects: [
     {
+      title: "JOBZY",
+      href: "https://jobzy-ten.vercel.app/",
+      dates: "",
+      active: true,
+      description:
+        "JOBZY is an AI-powered talent intelligence and recruitment platform that connects candidates and recruiters through one shared matching engine, helping job seekers close skill gaps and helping hiring teams screen resumes faster. It uses a hybrid engine that pairs deterministic, rule-based scoring (canonical skill extraction, Jaccard skill overlap, experience and ATS-readability checks) with an optional LLM layer for STAR-style bullet rewrites, executive summaries, and actionable recommendations, so full scoring still works without any AI key. The platform includes a universal resume analyzer that scores against any pasted job description, an AI job-description parser, bulk resume screening with candidate ranking and side-by-side comparison, and an application, shortlist, and interview workflow, all deployed on Vercel, Render, and MongoDB Atlas.",
+      technologies: [
+                "React",
+        "Vite",
+        "TypeScript",
+        "Tailwind CSS",
+        "React Router",
+        "Recharts",
+        "React Hook Form",
+        "Lucide React",
+        "Node.js",
+        "Express.js",
+        "MongoDB Atlas",
+        "Prisma ORM",
+        "JWT",
+        "Bcrypt",
+        "Multer",
+        "Helmet",
+        "pdf-parse",
+        "Mammoth",
+        "Gemini API",
+        "OpenAI API",
+        "Vercel",
+        "Render",
+        
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://jobzy-ten.vercel.app/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/ShubhamJha28/Jobzy",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/JOBZY.png",
+    },
+    {
       title: "ScamShield AI",
       href: "https://scam-shield-pink.vercel.app/",
       dates: "",
