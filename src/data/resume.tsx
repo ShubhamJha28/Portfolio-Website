@@ -110,7 +110,7 @@ export const DATA = {
         url: "mailto:shubhamjha28102004@gmail.com",
         icon: Icons.email,
 
-        navbar: true,
+        navbar: false,
       },
       Resume: {
         name: "Resume",
