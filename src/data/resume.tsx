@@ -28,31 +28,54 @@ export const DATA = {
   summary:
     "Computer Science undergraduate with expertise in Full-Stack Development, Data Structures & Algorithms, and scalable web applications. Proficient in C++, JavaScript, React.js, Node.js, Express.js, and MongoDB with experience in developing responsive applications and efficient backend systems.",
   avatarUrl: "/Shubham.png",
-  skills: [
+    skills: [
+    // Languages
     { name: "Java", icon: Java },
     { name: "C++", icon: skillIcon("cplusplus/00599C") },
     { name: "C", icon: skillIcon("c/A8B9CC") },
-    // { name: "Dart", icon: skillIcon("dart/0175C2") },
     { name: "JavaScript", icon: skillIcon("javascript/F7DF1E") },
     { name: "TypeScript", icon: skillIcon("typescript/3178C6") },
     { name: "Python", icon: skillIcon("python/3776AB") },
+    // { name: "Dart", icon: skillIcon("dart/0175C2") },
+
+    // Frontend
+    { name: "HTML5", icon: skillIcon("html5/E34F26") },
+    { name: "CSS", icon: skillIcon("css/663399") },
     { name: "React", icon: skillIcon("react/61DAFB") },
     { name: "Next.js", icon: skillIcon("nextdotjs/000000") },
-    { name: "Vite.js", icon: skillIcon("vite/646CFF") },
+    { name: "Vite", icon: skillIcon("vite/646CFF") },
+    { name: "Redux Toolkit", icon: skillIcon("redux/764ABC") },
+    { name: "React Router", icon: skillIcon("reactrouter/CA4245") },
     { name: "Tailwind CSS", icon: skillIcon("tailwindcss/06B6D4") },
+    { name: "Framer Motion", icon: skillIcon("framer/0055FF") },
+
+    // Backend
     { name: "Node.js", icon: skillIcon("nodedotjs/339933") },
     { name: "Express.js", icon: skillIcon("express/000000") },
-    { name: "Firebase", icon: skillIcon("firebase/FFCA28") },
-    { name: "PostgreSQL", icon: skillIcon("postgresql/4169E1") },
+    { name: "Prisma", icon: skillIcon("prisma/2D3748") },
+    { name: "JWT", icon: skillIcon("jsonwebtokens/000000") },
+
+    // Databases
     { name: "MongoDB", icon: skillIcon("mongodb/47A248") },
-    { name: "SQLite", icon: skillIcon("sqlite/003B57") },
+    { name: "PostgreSQL", icon: skillIcon("postgresql/4169E1") },
     { name: "MySQL", icon: skillIcon("mysql/4479A1") },
-    { name: "Firestore", icon: skillIcon("firebase/FFCA28") },
+    { name: "SQLite", icon: skillIcon("sqlite/003B57") },
+    { name: "Firebase", icon: skillIcon("firebase/FFCA28") },
+
+    // AI
+    { name: "Gemini API", icon: skillIcon("googlegemini/8E75B2") },
     // { name: "RAG", icon: skillIcon("openai/000000") },
     // { name: "LLM Integration", icon: skillIcon("openai/000000") },
     // { name: "Vector Search", icon: skillIcon("openai/000000") },
+
+    // Tools & Deployment
     { name: "Git/GitHub", icon: skillIcon("github/181717") },
+    { name: "Docker", icon: skillIcon("docker/2496ED") },
+    { name: "Figma", icon: skillIcon("figma/F24E1E") },
+    { name: "Vercel", icon: skillIcon("vercel/000000") },
+    { name: "Render", icon: skillIcon("render/000000") },
     //{ name: "Jira", icon: skillIcon("jira/0052CC") },
+  
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -87,7 +110,14 @@ export const DATA = {
         url: "#",
         icon: Icons.email,
 
-        navbar: false,
+        navbar: true,
+      },
+      Docs: {
+        name: "Resume",
+        url: "https://drive.google.com/file/d/1monBGsKfush0oh2BXKJlJbULmY3UoJVL/view?usp=sharing",
+        icon: NotebookIcon,
+
+        navbar: true,
       },
     },
   },
