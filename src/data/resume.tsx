@@ -105,14 +105,14 @@ export const DATA = {
 
         navbar: true,
       },
-      email: {
+      Email: {
         name: "Send Email",
-        url: "#",
+        url: "mailto:shubhamjha28102004@gmail.com",
         icon: Icons.email,
 
         navbar: true,
       },
-      Docs: {
+      Resume: {
         name: "Resume",
         url: "https://drive.google.com/file/d/1monBGsKfush0oh2BXKJlJbULmY3UoJVL/view?usp=sharing",
         icon: NotebookIcon,
@@ -250,8 +250,8 @@ export const DATA = {
         "Docker",
         "Tailwind CSS",
         "Framer Motion",
-        "Teseract.js",
-        "jsQr",
+        "Tesseract.js",
+        "jsQR",
         "jsPDF",
         "Gemini API",
         "Python",
