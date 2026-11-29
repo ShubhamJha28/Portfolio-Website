@@ -105,7 +105,7 @@ export const DATA = {
 
         navbar: true,
       },
-      Email: {
+      email: {
         name: "Send Email",
         url: "mailto:shubhamjha28102004@gmail.com",
         icon: Icons.email,
